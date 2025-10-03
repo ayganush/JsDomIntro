@@ -1,0 +1,115 @@
+/* Ümumi body */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f8f9fa;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ff7b00;
+  color: #fff;
+  padding: 10px 20px;
+  font-weight: bold;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-radius: 0 0 10px 10px;
+}
+
+.navbar .logo {
+  font-size: 20px;
+}
+
+.navbar .navIcons i {
+  font-size: 20px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.navbar .navIcons i:hover {
+  color: #ffc107;
+}
+
+/* Kart konteyneri */
+.cardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Kart */
+.card {
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.cardContent {
+  padding: 10px;
+}
+
+.cardTitle {
+  margin-bottom: 5px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.cardPrice {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+  display: block;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .cardContainer {
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 600px) {
+  .cardContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.removeBtn {
+  background-color: #dc7835;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.removeBtn:hover {
+  background-color: #a71d2a;
+}
